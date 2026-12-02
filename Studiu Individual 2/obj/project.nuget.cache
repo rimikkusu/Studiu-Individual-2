@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "7ytv6X0CqIA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Eduard\\OneDrive\\Desktop\\Studiu Individual 2\\Studiu Individual 2\\Studiu Individual 2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Eduard\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Eduard\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Eduard\\.nuget\\packages\\npgsql\\10.0.4\\npgsql.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
